@@ -41,7 +41,7 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "@octokit/graphql": "^9.0.5"
+    "@octokit/graphql": "^9.0.6"
   },
   "devDependencies": {
     "@joshjohanning/make-coverage-badge-better": "^1.0.1",
